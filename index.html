@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Muhamad Fajar Sayuto — Mahasiswa Teknik Informatika, pengembang Python, web, dan machine learning." />
+  <meta name="theme-color" content="#10243a" />
+  <title>Muhamad Fajar Sayuto | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Fajar, ke beranda"><span class="brand-mark">⌘</span><span>Fajar<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="#experience">Pengalaman</a>
+        <a class="nav-contact" href="#contact">Hubungi Saya <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> TERBUKA UNTUK KOLABORASI &amp; PELUANG</div>
+        <p class="hero-kicker">Halo, saya</p>
+        <h1>Muhamad Fajar<br><span>Sayuto.</span></h1>
+        <h2>Informatics Engineering <span class="muted">&amp; Tech Enthusiast</span></h2>
+        <p class="hero-description">Saya berfokus mengembangkan solusi digital berbasis data dan kecerdasan buatan, didukung pemahaman teknis IT infrastructure yang kuat. Berpengalaman dalam mengelola sistem teknis, menganalisis data untuk pengambilan keputusan, serta mengimplementasikan teknologi AI untuk menciptakan produk yang efisien dan berdampak.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Lihat Proyek <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Hubungi Saya</a>
+          <a href="assets/CV-Muhamad-Fajar-Sayuto.pdf" class="button button-cv" download> Download CV ↓ </a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Informatika</strong><span>Bidang studi</span></div>
+          <div><strong>IT Support, Data Analyst &amp; AI Engineer</strong><span>Fokus</span></div>
+          <div><strong>Nganjuk, Jawa Timur</strong><span>Domisili</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="photo-frame">
+          <img id="profile-photo" src="assets/profile.jpg" alt="Foto profil Muhamad Fajar Sayuto" onerror="this.style.display='none';document.querySelector('.photo-fallback').style.display='grid';" />
+          <div class="photo-fallback"><span>MF</span><small>Tambahkan foto profil</small></div>
+        </div>
+        <!-- <div class="floating-card card-top"><span class="mini-icon">⌘</span><div><b>Problem Solver</b><small>Build · Learn · Improve</small></div></div>
+        <div class="floating-card card-bottom"><span class="mini-icon blue">✳</span><div><b>Machine Learning</b><small>Computer Vision &amp; AI</small></div></div> -->
+        <div class="visual-caption">PORTFOLIO / 2026</div>
+      </div>
+      <!-- <a class="scroll-cue" href="#about"><span></span> GULIR UNTUK MENJELAJAH</a> -->
+    </section>
+
+    <section class="section section-light" id="about">
+      <div class="container about-grid">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">01 / TENTANG SAYA</p>
+          <h2>Menggabungkan rasa ingin tahu dengan <span>solusi teknologi.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="lead">Sarjana Teknik Informatika (IPK 3.91/4.00) dari Universitas Nusantara PGRI Kediri. Berfokus pada integrasi layanan IT Support, pemrosesan Data Analyst, pengembangan teknologi IoT, dan implementasi AI Generalist untuk mengubah tantangan teknis menjadi solusi digital terintegrasi.</p>
+          <p>Berfokus pada implementasi teknologi digital, saya berhasil merancang penelitian sortasi buah tomat otomatis berbasis kecerdasan buatan menggunakan arsitektur SSD-MobileNetV2 yang terintegrasi dengan perangkat IoT ESP32. Selain riset akademis, saya memperkuat pengalaman industri di PT Imersa Solusi Teknologi dalam dukungan teknis sertifikasi kompetensi dan aset visual. Saya juga mengembangkan aplikasi sistem presensi berbasis QR Code serta mengeksekusi analisis eksploratif performa properti RedDoorz untuk menyajikan rekomendasi berbasis data demi pertumbuhan bisnis.</p>
+          <div class="about-organization">
+            <div class="organization-section">
+              <h3>Pengalaman Organisasi</h3>
+
+              <div class="organization-grid">
+                  <div class="organization-card">
+                      <span class="organization-number">01</span>
+                      <h4>Himpunan Mahasiswa Teknik Informatika</h4>
+                      <p>
+                          Divisi Keorganisasian.<br>
+                          <span>2022-2025.</span>
+                      </p>
+                  </div>
+
+                  <div class="organization-card">
+                      <span class="organization-number">02</span>
+                      <h4>Badan Pengawas Pemilihan Umum Mahasiswa</h4>
+                      <p>
+                          Divisi Pengkajian Kebijakan & Sumberdaya Organisasi.<br>
+                          <span>2023-2025.</span>
+                      </p>
+                  </div>
+
+                  <div class="organization-card">
+                      <span class="organization-number">03</span>
+                      <h4>Nusantara Code</h4>
+                      <p>
+                          Web Developer & AI Engineer.<br>
+                          <span>2022-2025.</span>
+                      </p>
+                  </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-topline"><p class="eyebrow">02 / KEAHLIAN</p><span class="section-note">TOOLS &amp; TECHNOLOGIES</span></div>
+        <div class="skills-heading"><h2>Teknologi yang saya<br><span>gunakan dan pelajari.</span></h2><p>Berikut beberapa bahasa pemrograman, tools, dan area yang pernah saya gunakan dalam proses belajar maupun pengerjaan proyek.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-symbol">1</div>
+            <h3>
+              AI, Deep Learning &amp; Computer Vision
+            </h3>
+            <p>
+              Python, PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, SSD-MobileNetV2, TF-IDF, Text Preprocessing, Tokenization, Sentimen Analysis.
+            </p>
+          </article>
+          <article class="skill-card"><div class="skill-symbol">2</div>
+            <h3>
+              Internet of Things (IoT)
+            </h3>
+            <p>
+              ESP32, Arduino, Sensor IoT, Servo Motor, Relay.
+            </p>
+          </article>
+          <article class="skill-card"><div class="skill-symbol">3</div>
+            <h3>
+              Data Analyst &amp; Bussines Intelligence
+            </h3>
+            <p>
+              MYSQL, SQL, PostgreSQL, Pandas, Numpy, Tableau, Power BI, Streamlit, Seaborn, Matplotlib, Exploratory Data Analysis (EDA), Data Cleaning, Bussiness Insight Extraction, Statistical Analysis.
+            </p>
+          </article>
+          <article class="skill-card"><div class="skill-symbol">4</div>
+            <h3>
+              Web Developer &amp; Software Engineering
+            </h3>
+            <p>
+              HTML5, CSS, JavaScript, Boostrap, Tailwind CSS, Python, REST API, Git, Githun.
+            </p>
+          </article>
+          <article class="skill-card"><div class="skill-symbol">5</div>
+            <h3>
+              Microsoft Office
+            </h3>
+            <p>
+              Microsoft Word, Microsoft Excel, Microsoft PowerPoint.
+            </p>
+          </article>
+          <article class="skill-card"><div class="skill-symbol">6</div>
+            <h3>
+              Technical Support &amp; Creative Tech
+            </h3>
+            <p>
+              Canva, Adobe Photoshop, Troubleshooting, SOftware Instalation, Testing. 
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certification-section" id="sertifikasi">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">03 / SERTIFIKASI</p>
+                <h2>Sertifikasi dan Pelatihan</h2>
+                <p>
+                    Dokumentasi sertifikasi dan pelatihan yang telah
+                    diikuti sebagai bentuk pengembangan kompetensi.
+                </p>
+            </div>
+
+            <div class="certification-grid">
+                <a href="assets/TOEFL.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                  <div class="certification-icon">
+                      <i class="fa-solid fa-certificate"></i>
+                  </div>
+
+                  <div class="certification-content">
+                      <span class="certification-type">Sertifikasi</span>
+                      <h3>TOEFL</h3>
+                      <p>Royal English</p>
+                      <span class="certification-date">2025-2027</span>
+                  </div>
+
+                  <div class="certification-footer">
+                      <span>Lihat Dokumen</span>
+                      <i class="fas fa-arrow-up-right-from-square"></i>
+                  </div>
+
+                </a>
+
+                <a href="assets/Office.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Microsoft Office</h3>
+                        <p>TRUST Training Partners</p>
+                        <span class="certification-date">2025</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/REVO.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Intro Data Analyst</h3>
+                        <p>RevoU</p>
+                        <span class="certification-date">2024</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/DATA ANALYST.PDF"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Data Analyst</h3>
+                        <p>Bitlabs Academy</p>
+                        <span class="certification-date">2024</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/Data Engineer.PDF"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Data Engineer</h3>
+                        <p>Digital Skola</p>
+                        <span class="certification-date">2025</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/QA.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Quality Assurance</h3>
+                        <p>Alterra Academy</p>
+                        <span class="certification-date">2022</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/KMTEK.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Smart Electricity with Mappi32</h3>
+                        <p>KMTek</p>
+                        <span class="certification-date">2025</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/AI.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Limitless AI Potential</h3>
+                        <p>Dicoding Indonesia</p>
+                        <span class="certification-date">2025</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+                <a href="assets/sertifikat dicoding.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="certification-card">
+
+                    <div class="certification-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="certification-content">
+                        <span class="certification-type">Pelatihan</span>
+                        <h3>Dasar Git</h3>
+                        <p>Dicoding Indonesia</p>
+                        <span class="certification-date">2025</span>
+                    </div>
+
+                    <div class="certification-footer">
+                        <span>Lihat Dokumen</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+
+                </a>
+
+            </div>
+        </div> 
+    </section>
+
+    <!-- 04. Proyek Pilihan -->
+    <section class="section projects-section" id="projects">
+        <div class="container">
+
+            <div class="section-topline">
+                <p class="eyebrow">04 / PROYEK PILIHAN</p>
+                <span class="section-note">SELECTED WORK · 2022–2026</span>
+            </div>
+
+            <div class="projects-heading">
+                <h2>Beberapa hal yang<br><span>pernah saya bangun.</span></h2>
+                <p>
+                    Proyek akademik dan eksplorasi teknologi yang menjadi
+                    bagian dari perjalanan belajar saya.
+                </p>
+            </div>
+
+            <div class="project-list">
+
+                <!-- Proyek 01 -->
+                <article class="project-item">
+                    <span class="project-number">01</span>
+                    <div class="project-info">
+                        <span class="project-type">DEEP LEARNING · IOT · COMPUTER VISION</span>
+                        <h3>Sortasi Kematangan Buah Tomat (IoT & SSD-MobileNetV2)</h3>
+                        <p>
+                            Pengembangan sistem sortir otomatis buah tomat menggunakan model SSD-MobileNetV2 yang diintegrasikan dengan mikrokontroler ESP32 dalam ekosistem hardware-in-the-loop IoT.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>SSD-MobileNetV2</span>
+                            <span>ESP32 (IoT)</span>
+                            <span>OpenCV</span>
+                        </div>
+                    </div>
+                    <span class="project-status">PENELITIAN UTAMA</span>
+                </article>
+
+                <!-- Proyek 02 -->
+                <article class="project-item">
+                    <span class="project-number">02</span>
+                    <div class="project-info">
+                    <span class="project-type">DEEP LEARNING · COMPUTER VISION</span>
+                        <h3>Klasifikasi Kematangan Buah Apel</h3>
+                        <p>
+                            Eksplorasi model *computer vision* menggunakan arsitektur SSD-ResNet50 untuk mendeteksi serta mengklasifikasikan tingkat kematangan buah apel secara akurat.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>SSD-ResNet50</span>
+                            <span>Computer Vision</span>
+                        </div>
+                    </div>
+                    <span class="project-status">PROYEK</span>
+                </article>
+
+                <!-- Proyek 03 -->
+                <article class="project-item">
+                    <span class="project-number">03</span>
+                    <div class="project-info">
+                        <span class="project-type">DATA ANALYTICS · BUSINESS INTELLIGENCE</span>
+                        <h3>Analisis Performa RedDoorz</h3>
+                        <p>
+                            Melakukan analisis eksploratif dan pengolahan data performa properti RedDoorz untuk mengekstraksi actionable insights guna mendukung pertumbuhan dan strategi bisnis.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Tableau</span>
+                            <span>Data Visualization</span>
+                        </div>
+                    </div>
+                    <span class="project-status">ANALISIS DATA</span>
+                </article>
+
+                <!-- Proyek 04 -->
+                <article class="project-item">
+                    <span class="project-number">04</span>
+                    <div class="project-info">
+                        <span class="project-type">IOT · WEB DEVELOPMENT · PKM</span>
+                        <h3>Stasiun Cuaca Mini Berbasis IoT</h3>
+                        <p>
+                            Perancangan program pengamatan cuaca lokal mandiri melalui integrasi sensor mikrokontroler dengan platform website untuk pemantauan parameter cuaca *real-time*.
+                        </p>
+                        <div class="tag-row">
+                            <span>IoT</span>
+                            <span>ESP32</span>
+                            <span>Sensors</span>
+                            <span>HTML/CSS</span>
+                            <span>Web Integration</span>
+                        </div>
+                    </div>
+                    <span class="project-status">PKM PROJECT</span>
+                </article>
+
+                <!-- Proyek 05 -->
+                <article class="project-item">
+                    <span class="project-number">05</span>
+                    <div class="project-info">
+                        <span class="project-type">AI · IOT · SMART CITY · PKM</span>
+                        <h3>Sistem Deteksi Kerusakan Jalan</h3>
+                        <p>
+                            Inovasi sistem pemantauan dan deteksi kondisi infrastruktur jalan raya memanfaatkan kombinasi perangkat cerdas berbasis IoT dan kecerdasan buatan.
+                        </p>
+                        <div class="tag-row">
+                            <span>AI</span>
+                            <span>IoT</span>
+                            <span>Computer Vision</span>
+                            <span>Embedded Systems</span>
+                        </div>
+                    </div>
+                    <span class="project-status">PKM PROJECT</span>
+                </article>
+
+                <!-- Proyek 06 -->
+                <article class="project-item">
+                    <span class="project-number">06</span>
+                    <div class="project-info">
+                        <span class="project-type">WEB DEVELOPMENT · E-COMMERCE</span>
+                        <h3>Jaiton (Multi-Vendor Marketplace Penjahit)</h3>
+                        <p>
+                            Pengembangan platform marketplace berbasis web yang dirancang khusus untuk menghubungkan para penyedia jasa jahit lokal dengan pelanggan secara multi-vendor.
+                        </p>
+                        <div class="tag-row">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP/Database</span>
+                        </div>
+                    </div>
+                    <span class="project-status">APLIKASI WEB</span>
+                </article>
+
+                <!-- Proyek 07 -->
+                <article class="project-item">
+                    <span class="project-number">07</span>
+                    <div class="project-info">
+                        <span class="project-type">SOFTWARE DEVELOPMENT · FINANCE</span>
+                        <h3>Qshier (Financial Management Software)</h3>
+                        <p>
+                            Pembuatan aplikasi perangkat lunak manajemen keuangan dan kasir yang terstruktur untuk membantu pencatatan serta rekapitulasi transaksi bisnis harian.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>Database</span>
+                            <span>Financial Logic</span>
+                        </div>
+                    </div>
+                    <span class="project-status">APLIKASI</span>
+                </article>
+
+                <!-- Proyek 08 -->
+                <article class="project-item">
+                    <span class="project-number">08</span>
+                    <div class="project-info">
+                        <span class="project-type">UTILITY TOOL · PYTHON</span>
+                        <h3>Konverter Dokumen PDF & Word</h3>
+                        <p>
+                            Aplikasi utilitas praktis untuk mengonversi format dokumen dari PDF ke Word secara bolak-balik guna mempermudah pengolahan dan penyuntingan teks dokumen.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>PyPDF2 / python-docx</span>
+                        </div>
+                    </div>
+                    <span class="project-status">UTILITY</span>
+                </article>
+
+                <!-- Proyek 09 -->
+                <article class="project-item">
+                    <span class="project-number">09</span>
+                    <div class="project-info">
+                        <span class="project-type">NLP · TEXT ANALYTICS</span>
+                        <h3>Analisis Sentimen Ulasan Shopee</h3>
+                        <p>
+                            Implementasi pengolahan teks (*Natural Language Processing*) untuk menganalisis dan mengklasifikasikan sentimen ulasan atau rating pengguna pada platform e-commerce Shopee.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>NLP</span>
+                            <span>TF-IDF</span>
+                        </div>
+                    </div>
+                    <span class="project-status">MACHINE LEARNING</span>
+                </article>
+
+                <!-- Proyek 10 -->
+                <article class="project-item">
+                    <span class="project-number">10</span>
+                    <div class="project-info">
+                        <span class="project-type">WEB DEVELOPMENT · AUTOMATION</span>
+                        <h3>Sistem Presensi QR Code</h3>
+                        <p>
+                            Pengembangan aplikasi presensi digital berbasis web menggunakan pemindaian QR Code yang terintegrasi langsung dengan Google Sheets untuk rekapitulasi data kehadiran.
+                        </p>
+                        <div class="tag-row">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>Google Sheets API</span>
+                            <span>QR Code Scanner</span>
+                        </div>
+                    </div>
+                    <span class="project-status">APLIKASI</span>
+                </article>
+
+            </div>
+
+            <p class="project-footnote">
+                Beberapa proyek merupakan hasil pengembangan akademik
+                dan eksplorasi teknologi secara mandiri.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="section section-light" id="experience">
+      <div class="container experience-grid">
+        <div>
+            <p class="eyebrow dark-eyebrow">05 / PENGALAMAN</p>
+
+            <h2>Berproses melalui<br><span>pengalaman profesional.</span></h2>
+
+            <p class="experience-intro">
+                Pengalaman di lingkungan profesional menjadi bagian dari
+                perjalanan saya dalam mengembangkan keterampilan,
+                memperluas wawasan, dan memahami dunia kerja.
+            </p>
+        </div>
+        <div class="timeline">
+
+            <!-- Pengalaman 1: PT Imersa Solusi Teknologi -->
+            <article class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div class="timeline-date">
+                    FEBRUARI – MARET 2025
+                </div>
+
+                <h3>PT Imersa Solusi Teknologi</h3>
+
+                <p>
+                    Menyelesaikan berbagai proyek desain grafis, mengembangkan
+                    website untuk sistem booking, serta mengawasi pelaksanaan
+                    tes kompetensi guna memastikan kegiatan berjalan sesuai
+                    prosedur yang ditetapkan.
+                </p>
+            </article>
+
+            <!-- Pengalaman 2: Bitlabs Academy -->
+            <article class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div class="timeline-date">
+                    SEPTEMBER – DESEMBER 2024
+                </div>
+
+                <h3>PT Indobit Digital Raya (Bitlabs Academy)</h3>
+
+                <p>
+                    Melakukan pembersihan dan pengolahan data, menganalisis
+                    data untuk menghasilkan insight, serta membuat dashboard
+                    interaktif menggunakan Tableau untuk memvisualisasikan
+                    hasil analisis secara informatif.
+                </p>
+            </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">06 / HUBUNGI SAYA</p>
+        <h2>Punya ide menarik?<br><span>Mari kita diskusikan.</span></h2>
+        <p>Saya terbuka untuk berdiskusi, berkolaborasi, dan mempelajari peluang baru di bidang teknologi.</p>
+        <a class="button button-light" href="https://api.whatsapp.com/send?phone=6282334389614" target="_blank">WhatsApp <span>↗</span></a>
+        <div class="contact-links"><a href="https://www.instagram.com/fajarsayuto/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://linkedin.com/in/muhamad-fajar-sayuto-5a9a6230a " target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="mailto:muhamadfajarsayuto@gmail.com">Email ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">F</span><span>fajar<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Muhamad Fajar Sayuto. All rights reserved.</p><a href="#home" class="back-top">KEMBALI KE ATAS ↑</a></div></footer>
+</body>
+</html>
